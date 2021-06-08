@@ -1,2 +1,2 @@
-- Merancang ulamg design user interface
-- Mensingkronkan codingan dengan user interface 
+- Merancang ulang design user interface
+- Melakukan coding tahap awal, dan mendeploy/push ke github
