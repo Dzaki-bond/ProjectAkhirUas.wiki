@@ -1,0 +1,2 @@
+- Merancang ulamg design user interface
+- Mensingkronkan codingan dengan user interface 
